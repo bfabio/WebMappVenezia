@@ -1,8 +1,8 @@
-# This repository adheres to the publiccode.yml standard by including this 
+# This repository adheres to the publiccode.yml standard by including this
 # metadata file that makes public software easily discoverable.
-# More info at https://github.com/italia/publiccode.yml
+# More info at https://github.com/publiccodeyml/publiccode.yml
 
-publiccodeYmlVersion: '0.2'
+publiccodeYmlVersion: '0'
 categories:
   - geographic-information-systems
 description:
@@ -13,7 +13,6 @@ description:
       - geolocalizza scuole e uffici pubblici
       - piste ciclabili
       - ospedali e farmacie
-    genericName: Rappresentazione info territoriali
     localisedName: WebMappVenezia
     longDescription: |
       WebMapp è stata sviluppata per Città metropolitana di Venezia ed è uno
@@ -21,7 +20,7 @@ description:
       ricercare informazioni sul territorio metropolitano in maniera dinamica,
       semplice e immediata. L'applicazione geolocalizza le informazioni raccolte
       con il supporto degli enti locali del territorio ed integra il database
-      con layers tematici relativi a servizi presenti nell'area metropolitana: 
+      con layers tematici relativi a servizi presenti nell'area metropolitana:
       farmacie di turno, piste ciclabili, punti di interesse, eventi,
       limitazioni del traffico urbano, distributori, uffici pubblici e tante
       altre utili informazioni  del territorio
@@ -31,30 +30,15 @@ description:
 developmentStatus: stable
 intendedAudience:
   countries:
-    - it
+    - IT
   scope:
     - environment
     - government
     - local-authorities
     - society
     - tourism
-isBasedOn:
-  - sencha
-it:
-  conforme:
-    gdpr: true
-    lineeGuidaDesign: false
-    misureMinimeSicurezza: true
-    modelloInteroperabilita: false
-  countryExtensionVersion: '0.2'
-  piattaforme:
-    anpr: false
-    cie: false
-    pagopa: false
-    spid: false
 legal:
   license: GPL-3.0-or-later
-  repoOwner: Città metropolitana di Venezia
 localisation:
   availableLanguages:
     - it
@@ -65,10 +49,6 @@ maintenance:
     - email: informatica@cittametropolitana.ve.it
       name: Luca Celeghin
       phone: '+390412501953'
-  contractors:
-    - name: Corvallis S.p.A.
-      until: '2022-09-01'
-      website: 'https://corvallis.it/'
   type: internal
 name: 'WebMapp '
 platforms:
@@ -77,3 +57,6 @@ platforms:
 releaseDate: '2022-09-06'
 softwareType: standalone/iot
 url: 'https://github.com/CittaMetropolitanaVenezia/WebMappVenezia'
+organisation:
+  name: Citta' Metropolitana di Venezia
+  uri: 'urn:x-italian-pa:p_ve'
